@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/cbarbier/gitcrypt#readme",
   "dependencies": {
-    "node-yaml-config": "0.0.6"
+    "node-yaml-config": "1.0.0"
   }
 }
